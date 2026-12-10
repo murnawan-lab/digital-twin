@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penjelasan Fase 0 (TKT 4, 2026) — Digital Twin Logistik Pangan Jawa Barat | BIMA 2027</title>
+  <meta name="description" content="Penjelasan interaktif dan berbasis data aktual untuk Fase 0 Studi Pendahuluan TKT 4 (2026): Integrasi Data 2020–2026, Tiga Uji Empiris Refutation, dan Benchmark ALC-PI-STGNN v2.1 pada 9.159 titik uji." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">BIMA 2027</span>
+        <span class="brand-sub">Fase 0 • TKT 4</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
+        <a href="#anatomi">Anatomi Diagram</a>
+        <a href="#pilar-1">1. Integrasi Data</a>
+        <a href="#pilar-2">2. Uji Refutation</a>
+        <a href="#pilar-3">3. Benchmark STGNN</a>
+        <a href="#roadmap">Posisi TKT 4 → 6</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span>STUDI PENDAHULUAN TKT 4 (2026)</span>
+          <span class="sep">•</span>
+          <span>PENANGGUNG JAWAB: KETUA PENGUSUL &amp; TIM AWAL</span>
+        </div>
+        <h1>Anatomi &amp; Penjelasan Ilmiah Fase 0: Fondasi Empiris Digital Twin Logistik Pangan Jawa Barat</h1>
+        <p class="hero-lead">
+          Diagram Fase 0 merangkum seluruh riset pendahuluan yang <strong>telah selesai dilaksanakan pada 2026</strong> sebagai landasan ilmiah proposal Penelitian Terapan BIMA 2027–2028. Halaman ini membedah setiap angka, istilah, dan bukti empiris pada tiga pilar utama: integrasi data multi-modal (2020–2026), tiga uji empiris <em>refutation</em>, serta validasi arsitektur <code>ALC-PI-STGNN v2.1</code> lintas 9.159 titik uji aktual.
+        </p>
+
+        <div class="kpi-strip" role="region" aria-label="Ringkasan Capaian Kuantitatif Fase 0">
+          <div class="kpi-card">
+            <div class="kpi-value">5.957</div>
+            <div class="kpi-label">Desa/Kelurahan Jawa Barat</div>
+            <div class="kpi-meta">482.517 baris CHIRPS v3 + DEM 30m</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">28.536</div>
+            <div class="kpi-label">Ruas Jalan OSM Riil</div>
+            <div class="kpi-meta">6.442 simpul &amp; 4.142 titik logistik</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">9.159</div>
+            <div class="kpi-label">Titik Uji Kronologis</div>
+            <div class="kpi-meta">3 jalur independen (tanpa leakage)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">4,677%</div>
+            <div class="kpi-label">MAPE Terbaik (OSM-Sharp)</div>
+            <div class="kpi-meta">EWS AUROC 0,720 • F1 Cabai 0,610</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE DIAGRAM REPLICA -->
+    <section id="anatomi" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Peta Diagram Interaktif</span>
+            <h2>Bedah Langsung Setiap Blok &amp; Butir pada Gambar</h2>
+            <p class="section-desc">
+              Klik salah satu dari tiga blok proses atau sembilan butir temuan di dalam diagram di bawah ini untuk membaca arti ilmiah, rumus/metodologi, dan berkas data pembuktiannya.
+            </p>
+          </div>
+        </div>
+
+        <div class="diagram-shell">
+          <div class="diagram-band-header">
+            <div class="diagram-band-title">FASE 0 (SUDAH DILAKSANAKAN: STUDI PENDAHULUAN TKT 4, 2026)</div>
+            <div class="diagram-band-owner">Penanggung Jawab: Ketua Pengusul &amp; Tim Awal</div>
+          </div>
+
+          <div class="diagram-flow" id="interactive-diagram">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <div class="inspector-panel" id="diagram-inspector" aria-live="polite">
+          <!-- Synchronized deep-dive panel rendered by app.js -->
+        </div>
+
+        <aside class="technical-note">
+          <strong>Catatan Pembacaan Istilah pada Gambar:</strong>
+          Pada kotak pertama tertulis <em>"Panel WFP 9x8, Cabai, RTPP 18"</em>. Dalam repositori data riset aktual (<code>02_processed_data/13_panel_jabar_18markets_wb_rtfp_2020_2026.csv</code>), penulisan <em>"RTPP 18"</em> merujuk pada panel validasi eksternal <strong>World Bank RTFP 18</strong> (<em>Real-Time Food Prices</em>) yang mencakup 18 pasar fisik × 9 seri harga termasuk <em>Food Price Index</em>.
+        </aside>
+      </div>
+    </section>
+
+    <!-- PILAR 1: INTEGRASI DATA -->
+    <section id="pilar-1" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Blok 1 Diagram • Status: SELESAI (17 CSV Tervalidasi)</span>
+            <h2>1. Integrasi Data Multi-Modal 2020–2026</h2>
+            <p class="section-desc">
+              Fondasi Digital Twin dibangun dengan menyatukan data iklim resolusi mikro 5.957 desa, topografi satelit 30 meter, graf jaringan jalan fisik OpenStreetMap, dan tiga panel harga pangan tanpa interpolasi sintetis pada target harga.
+            </p>
+          </div>
+        </div>
+
+        <div class="three-col-grid">
+          <article class="info-card">
+            <div class="info-card-num">01</div>
+            <h3>5.957 Desa CHIRPS v3 + DEM</h3>
+            <p>
+              Sebanyak <strong>482.517 baris desa-bulan</strong> (Jan 2020–Nov 2026) pada 5.957 desa/kelurahan BIG 2026 dipadukan dengan DEM 30m (SRTM, Copernicus, ALOS), Sentinel-2, Landsat-8, Sentinel-1, dan ERA5-Land. Sistem menghitung curah hujan tertimbang lahan pertanian, sebaran spasial antar-desa (<code>std</code>, <code>IQR</code>), persentase desa mengalami stres kekeringan/banjir, serta anomali klimatologi 2020–2024.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-num">02</div>
+            <h3>28.536 Ruas Jalan OSM Jabar</h3>
+            <p>
+              Jaringan jalan tol, arteri, dan kolektor OpenStreetMap dikonversi menjadi graf terhubung (<strong>6.442 simpul jalan</strong> dan <strong>7.739 ruas utama</strong>) ditambah <strong>4.142 titik pasar, gudang, dan penggilingan</strong>. Dari graf ini dihasilkan matriks waktu tempuh riil 27×27 kabupaten/kota dengan rasio kelokan jalan (<em>road circuity ratio</em>) rata-rata <strong>1,404</strong> (median 1,165; maksimum 10,747).
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="info-card-num">03</div>
+            <h3>Panel WFP 9×8, Cabai, &amp; RTFP 18</h3>
+            <p>
+              Panel induk menggabungkan <strong>5.976 baris</strong> WFP (9 pasar × 8 komoditas strategis, 93,44% observasi aktual, 97 variabel gabungan), panel stres hortikultura cabai/bawang merah (100% observasi aktual 2020–2024), serta panel independen World Bank RTFP pada <strong>18 pasar fisik × 9 seri</strong>. Pembagian kronologis ketat diterapkan: <em>Train</em> (Jul 2020–Des 2024), <em>Val</em> (Jan–Sep 2025), dan <em>Test</em> (Okt 2025–Nov 2026).
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive Geo Logistics Map + Corridor Inspector -->
+        <div class="split-panel">
+          <div class="panel-box">
+            <div class="panel-header">
+              <h3>Peta Graf Logistik Riil Jawa Barat (9 Pasar WFP + 3 Lumbung Pantura)</h3>
+              <span class="panel-badge">Klik simpul kota untuk inspeksi</span>
+            </div>
+            <div class="map-wrap">
+              <svg id="jabar-map" viewBox="0 0 760 400" role="img" aria-label="Peta jaringan jalan OSM antar 9 pasar dan 3 lumbung padi Jawa Barat"></svg>
+            </div>
+            <div class="map-legend">
+              <span><i class="dot dot-central"></i> Hub Sentral (Bandung)</span>
+              <span><i class="dot dot-consumer"></i> Hub Konsumen (Jabodetabek)</span>
+              <span><i class="dot dot-regional"></i> Koridor Selatan / Timur</span>
+              <span><i class="dot dot-granary"></i> Sentra Lumbung Pantura</span>
+            </div>
+          </div>
+
+          <div class="panel-box" id="node-inspector">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- 17 CSV Validated Catalog -->
+        <div class="panel-box mt-24">
+          <div class="panel-header">
+            <div>
+              <h3>Inventaris 17 Berkas CSV Tervalidasi (<code>02_processed_data/</code>)</h3>
+              <p class="panel-sub">Filter berdasarkan kelompok data untuk melihat rincian berkas yang menjadi keluaran Blok 1.</p>
+            </div>
+            <div class="filter-pills" id="csv-filters">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+          <div class="csv-grid" id="csv-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR 2: UJI EMPIRIS REFUTATION -->
+    <section id="pilar-2" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Blok 2 Diagram • Status: SELESAI &amp; TERUJI STATISTIK</span>
+            <h2>2. Tiga Uji Empiris <em>Refutation</em> (Pembuktian Bantahan Asumsi Baku)</h2>
+            <p class="section-desc">
+              Dalam standar riset Q1, sebelum membangun model AI, peneliti wajib membuktikan mengapa pendekatan konvensional gagal. Fase 0 menghasilkan tiga bukti empiris yang membantah asumsi baku ketahanan pangan dan pemodelan spasial.
+            </p>
+          </div>
+        </div>
+
+        <!-- Refutation 1: Paradoks Lumbung -->
+        <div class="panel-box">
+          <div class="panel-header">
+            <div>
+              <span class="ref-badge ref-amber">Uji Refutation #1</span>
+              <h3>Paradoks Lumbung Pangan Jawa Barat (27 Kabupaten/Kota, <em>r</em> = +0,651)</h3>
+            </div>
+            <span class="panel-badge">Spearman Rank Correlation</span>
+          </div>
+
+          <div class="paradox-layout">
+            <div class="paradox-compare">
+              <div class="city-card city-granary">
+                <div class="city-role">Sentra Lumbung Padi #1</div>
+                <h4>Kab. Indramayu</h4>
+                <div class="city-stats">
+                  <div><span>Produksi Padi</span><strong>1.406.384 ton/thn</strong></div>
+                  <div><span>Harga Beras Si Linda</span><strong>Rp14.625 / kg</strong></div>
+                  <div><span>Kemiskinan 2026</span><strong class="text-amber">10,65%</strong></div>
+                  <div><span>Kepadatan Jalan OSM</span><strong>0,34 km/km²</strong></div>
+                </div>
+              </div>
+
+              <div class="vs-divider" aria-hidden="true">VS</div>
+
+              <div class="city-card city-urban">
+                <div class="city-role">Kawasan Konsumen Padat Jalan</div>
+                <h4>Kab. Bekasi</h4>
+                <div class="city-stats">
+                  <div><span>Produksi Padi</span><strong>514.287 ton/thn</strong></div>
+                  <div><span>Harga Beras Si Linda</span><strong>Rp12.500 / kg</strong></div>
+                  <div><span>Kemiskinan 2026</span><strong class="text-teal">4,12%</strong></div>
+                  <div><span>Kepadatan Jalan OSM</span><strong>1,00 km/km²</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="corr-table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Pasangan Variabel (27 Kab/Kota)</th>
+                    <th class="num">Spearman &rho;</th>
+                    <th class="num"><em>p</em>-value</th>
+                    <th>Interpretasi Empiris</th>
+                  </tr>
+                </thead>
+                <tbody id="paradox-table-body">
+                  <!-- Populated by app.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Refutation 2 & 3 -->
+        <div class="two-col-grid mt-24">
+          <div class="panel-box">
+            <div class="panel-header">
+              <div>
+                <span class="ref-badge ref-teal">Uji Refutation #2</span>
+                <h3>Waktu Tempuh OSM &gt; Jarak Euclidean (5/8 Komoditas)</h3>
+              </div>
+            </div>
+            <p class="panel-sub">
+              Korelasi kedekatan spasial terhadap sinkronisasi harga antar-9 pasar (2020–2026). Pada rantai pasok darat intensif (telur, bawang merah, minyak goreng, daging sapi), waktu tempuh jalan riil OSM jauh mengungguli jarak garis lurus.
+            </p>
+            <div id="osm-euclid-chart" class="svg-chart-wrap"></div>
+          </div>
+
+          <div class="panel-box">
+            <div class="panel-header">
+              <div>
+                <span class="ref-badge ref-rose">Uji Refutation #3</span>
+                <h3>Bias Suhu Reanalisis Global vs Stasiun Fisik BMKG (hingga -4,84 &deg;C)</h3>
+              </div>
+            </div>
+            <p class="panel-sub">
+              Validasi <strong>5.566 pengamatan harian</strong> (2020–2025) di 3 stasiun WMO/BMKG terhadap NASA POWER menunjukkan hujan bulanan berkorelasi kuat (<em>r</em> = 0,724–0,836), namun suhu harian mengalami bias sistematis besar akibat elevasi curam.
+            </p>
+            <div id="bmkg-bias-list" class="bmkg-list"></div>
+            <div class="bmkg-takeaway">
+              <strong>Implikasi Arsitektur:</strong> Menggunakan suhu reanalisis mentah tanpa kalibrasi elevasi dan agregasi mikro 5.957 desa akan mendistorsi sinyal stres tanaman.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PILAR 3: BENCHMARK ALC-PI-STGNN v2.1 -->
+    <section id="pilar-3" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Blok 3 Diagram • Status: SELESAI (TKT 4 Tercapai)</span>
+            <h2>3. Benchmark <code>ALC-PI-STGNN v2.1</code> &amp; Validasi Tiga Jalur</h2>
+            <p class="section-desc">
+              Arsitektur <em>Agro-Logistics &amp; Climate Physics-Informed Spatio-Temporal Graph Neural Network</em> diuji pada <strong>9.159 titik uji kronologis</strong> dengan 4 <em>random seed</em> independen dan tanpa kebocoran data masa depan.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Architectural Innovations -->
+        <div class="four-col-grid">
+          <div class="arch-card">
+            <div class="arch-code">01 • VolNorm + EB</div>
+            <h4>Volatility-Normalized Scaling</h4>
+            <p>Menormalisasi log-perubahan harga memakai deviasi standar periode latih &sigma;<sub>c,h</sub> agar komoditas ekstrem (cabai) tidak merusak gradien komoditas stabil (beras HET).</p>
+          </div>
+          <div class="arch-card">
+            <div class="arch-code">02 • OSM-Sharp &amp; ADGF</div>
+            <h4>Adaptive Dual-Graph Fusion</h4>
+            <p>Memadukan graf waktu tempuh jalan riil OSM ber-<em>bandwidth</em> adaptif &tau;<sub>c</sub> dengan graf perdagangan laten: <code>A = &alpha;A_OSM(&tau;) + (1-&alpha;)A_adapt</code>.</p>
+          </div>
+          <div class="arch-card">
+            <div class="arch-code">03 • CCG-Exo</div>
+            <h4>Commodity Climate Gating</h4>
+            <p>Gerbang eksogen &gamma;<sub>c</sub> &isin; (0,1) menyaring fitur agroklimat 5.957 desa secara selektif per komoditas tanpa label taksonomi manual.</p>
+          </div>
+          <div class="arch-card">
+            <div class="arch-code">04 • PI-EWS</div>
+            <h4>Multi-Task Physics Surge Head</h4>
+            <p>Meramalkan harga sekaligus probabilitas lonjakan (persentil ke-80), dikawal penalti kelancaran arbitrase Laplacian OSM &amp; monotonisitas stres lumbung.</p>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Track Benchmark Explorer -->
+        <div class="panel-box mt-24">
+          <div class="panel-header">
+            <div>
+              <h3>Eksplorasi Hasil Validasi 3 Jalur (Total 9.159 Titik Uji)</h3>
+              <p class="panel-sub" id="track-period-sub">Pilih jalur validasi untuk membandingkan kinerja model baseline, temporal, graf Euclid, OSM-Sharp, dan ALC-PI-STGNN v2/v2.1.</p>
+            </div>
+            <div class="track-tabs" role="tablist">
+              <button class="track-tab active" data-track="trackA" role="tab" aria-selected="true">Jalur A: WFP 9×8 (N=2.760)</button>
+              <button class="track-tab" data-track="trackB" role="tab" aria-selected="false">Jalur B: Cabai (N=567)</button>
+              <button class="track-tab" data-track="trackC" role="tab" aria-selected="false">Jalur C: RTFP 18 (N=5.832)</button>
+            </div>
+          </div>
+
+          <div id="track-highlight" class="track-callout"></div>
+
+          <div class="benchmark-layout">
+            <div class="table-scroll">
+              <table class="data-table" id="benchmark-table">
+                <thead>
+                  <tr>
+                    <th>Model</th>
+                    <th class="num">MAPE (%)</th>
+                    <th class="num">RMSE (Rp/kg)</th>
+                    <th class="num">DirAcc NZ (%)</th>
+                    <th class="num">EWS F1</th>
+                    <th class="num">AUROC</th>
+                    <th>Catatan</th>
+                  </tr>
+                </thead>
+                <tbody id="benchmark-tbody"></tbody>
+              </table>
+            </div>
+            <div class="horizon-box" id="horizon-detail"></div>
+          </div>
+        </div>
+
+        <!-- Regime Discovery Interpretability -->
+        <div class="panel-box mt-24">
+          <div class="panel-header">
+            <div>
+              <h3>Penemuan Otomatis Rezim Agronomi–Ekonomi (<code>CCG-Exo</code> &amp; Bobot Jalan OSM)</h3>
+              <p class="panel-sub">
+                Tanpa diberi label kategori produk, model otomatis memberi bobot gerbang iklim &gamma;<sub>c</sub> tertinggi pada tanaman lahan terbuka (Bawang Merah 0,431; Beras 0,404) dan terendah pada ternak kandang/impor (Telur 0,172; Ayam 0,229), sementara graf jalan fisik OSM (&alpha;<sub>c</sub> pada v2.1) mendominasi 87,7%–95,0%.
+              </p>
+            </div>
+          </div>
+          <div id="regime-bars" class="regime-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP POSITION -->
+    <section id="roadmap" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-tag">Peta Jalan Penelitian 2023–2030</span>
+            <h2>Posisi Fase 0 (TKT 4) Menuju Usulan BIMA 2027–2028 (TKT 6)</h2>
+            <p class="section-desc">
+              Fase 0 bukanlah rencana kerja, melainkan bukti kesiapan teknologi (TKT 4 tervalidasi di laboratorium) yang menjadi titik tolak pelaksanaan Tahun ke-1 (TKT 5) dan Tahun ke-2 (TKT 6) bersama mitra DKPP dan TPID Provinsi Jawa Barat.
+            </p>
+          </div>
+        </div>
+
+        <div class="roadmap-grid" id="roadmap-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Digital Twin Logistik Pangan Jawa Barat — Penjelasan Fase 0 (TKT 4, 2026)</strong>
+        <p>Seluruh metrik bersumber dari eksperimen aktual repositori <code>BIMA-2027-PT</code> (<code>02_processed_data</code>, <code>03_experiments_phase1</code>, <code>04_experiments_stage1b_q1</code>) dengan pemisahan kronologis ketat tanpa data sintetis pada target harga.</p>
+      </div>
+      <div class="footer-meta">
+        <span>GitHub: <code>murnawan-lab/digital-twin/01_fase_0</code></span>
+        <span>Drive: <code>BIMA-2027-PT/07_outputs/web/01_fase_0</code></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
